@@ -275,11 +275,10 @@ __pycache__/
 # Cake - Uncomment if you are using it
 # tools/
 tools/Cake.CoreCLR
-.vscode
 tools
 .dotnet
 
 # .env file contains default environment variables for docker
-.env
 
 .DS_Store
+config.bat
